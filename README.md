@@ -2,7 +2,7 @@
 
 Where should a battery go on a congested network, and how large should it be? This project answers that with a 24-hour DC optimal power flow (DC-OPF) on the PJM 5-bus test case, built in Python with Pyomo and solved with HiGHS. A battery is added at one candidate bus at a time, and daily operating-cost savings are compared across locations, power ratings and energy capacities. The model's dual variables (nodal prices and the Branch 6 shadow price) are then used to explain why the results come out as they do.
 
-It builds on the single-period DC-OPF in [pjm5-opf](https://github.com/vjkhtw/pjm5-opf), which supplies the network, cost data and the validated base model.
+It builds on the single-period DC-OPF in [dc-opf](https://github.com/vjkhtw/pyomo-optimal-power-flow/blob/main/notebooks/dc-opf.ipynb), which supplies the network, cost data and the validated base model.
 
 ## **Key results**
 
